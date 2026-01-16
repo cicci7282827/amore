@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Per Te ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="screen active" id="s1">
+  <div class="paper">
+    <div class="heart">❤️</div>
+    <h1>EI AMORE MIO</h1>
+    <p>Ti ho scritto una lettera</p>
+    <div class="choice">
+      <button class="x">✖</button>
+      <button class="v" onclick="next()">✔</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s2">
+  <div class="paper">
+    <div class="heart small">❤️</div>
+    <h1>DAI, PER FAVORE?</h1>
+    <p>Ho preparato questo regalo solo per te</p>
+    <button class="continue" onclick="next()">💌</button>
+  </div>
+</section>
+
+<section class="screen" id="s3">
+  <h2>Fiori per te 🌹</h2>
+  <p class="sub">Clicca sulla lettera per una sorpresa</p>
+
+  <div class="flowers">
+    <div class="roses">🌹 🌹 🌹</div>
+    <div class="vase">SOLO<br>PER TE</div>
+    <div class="letter" onclick="openLetter()">✉</div>
+  </div>
+
+  <div class="overlay" id="letterBox">
+    <div class="letter-paper">
+      <h3>🤍</h3>
+      <p>
+        Ciao amore mio,<br><br>
+
+        oggi è il nostro mesiversario e quindi sono 1 anno e 3 mesi che stiamo insieme.
+        Lo so, non è iniziato nel migliore dei modi e forse non dovremmo nemmeno festeggiare,
+        ma ci tengo a dire che tu per me sei la persona più importante della mia vita
+        e che questi giorni mi sono serviti davvero tanto.<br><br>
+
+        Tutte le liti, le pause che ci siamo presi mi sono servite per capire cosa davvero
+        dovessi migliorare in me stesso per darti davvero quello che tu meriti,
+        cioè tutto l’amore incondizionato del mondo.<br><br>
+
+        Non smetterò mai di ringraziarti delle lezioni che mi dai,
+        ma soprattutto non smetterò mai di lottare per noi,
+        per farci stare bene una volta per tutte
+        e ti prometto che quel momento è più vicino che mai.<br><br>
+
+        Ti amo Alessia, sei un pezzo della mia anima 🤍
+      </p>
+      <button onclick="closeLetter()">Chiudi</button>
+    </div>
+  </div>
+</section>
+
+<!-- Musica -->
+<iframe
+  id="music"
+  width="0"
+  height="0"
+  src=""
+  frameborder="0"
+  allow="autoplay"
+  allowfullscreen>
+</iframe>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

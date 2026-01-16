@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  background: #f8f3ee;
+  font-family: 'Georgia', serif;
+  color: #8b1d1d;
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  animation: fade 0.6s ease;
+}
+
+.screen.active {
+  display: flex;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.paper {
+  background: #fdf9f5;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  max-width: 320px;
+}
+
+.heart {
+  font-size: 80px;
+  animation: pulse 1.4s infinite;
+}
+
+.heart.small {
+  font-size: 70px;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+h1 {
+  margin: 15px 0;
+  letter-spacing: 2px;
+}
+
+.choice button {
+  margin: 15px;
+  font-size: 22px;
+  padding: 12px 18px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+
+.x { background: #c94c4c; color: white; }
+.v { background: #b22222; color: white; }
+
+.continue {
+  margin-top: 15px;
+  font-size: 20px;
+  padding: 12px 18px;
+  background: #b22222;
+  color: white;
+  border: none;
+  border-radius: 50%;
+}
+
+.sub {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.flowers {
+  position: relative;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.roses {
+  font-size: 45px;
+}
+
+.vase {
+  background: #b22222;
+  color: white;
+  width: 180px;
+  padding: 20px;
+  margin: 10px auto;
+  border-radius: 0 0 80px 80px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.letter {
+  position: absolute;
+  right: -35px;
+  top: 55%;
+  font-size: 38px;
+  cursor: pointer;
+  animation: pulse 1.6s infinite;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  justify-content: center;
+  align-items: center;
+}
+
+.letter-paper {
+  background: #fffaf3;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 300px;
+  text-align: center;
+}
